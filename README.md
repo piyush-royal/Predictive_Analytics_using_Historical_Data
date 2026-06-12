@@ -1,13 +1,13 @@
-Predictive Analytics Using Historical Data
+#Predictive Analytics Using Historical Data
 
-Project Overview
+##Project Overview
 
 This project focuses on building a predictive analytics model using Walmart historical sales data. The objective is to analyze past sales trends, identify key business insights, and forecast future sales using Machine Learning techniques.
 
 The project includes data preprocessing, exploratory data analysis (EDA), feature engineering, predictive modeling, and performance evaluation.
 
 
-Objectives
+##Objectives
 
 - Analyze historical Walmart sales data
 - Identify seasonal and holiday sales patterns
@@ -17,7 +17,7 @@ Objectives
 
 
 
-Dataset
+##Dataset
 
 The project uses the Walmart Sales Forecasting dataset containing:
 
@@ -32,7 +32,7 @@ The project uses the Walmart Sales Forecasting dataset containing:
 
 
 
-Technologies Used
+##Technologies Used
 
 - Python
 - Pandas
@@ -40,9 +40,9 @@ Technologies Used
 - Matplotlib
 - Scikit-Learn
 
-Project Workflow
+##Project Workflow
 
-1. Data Collection
+###1. Data Collection
 
 Loaded the following datasets:
 
@@ -50,14 +50,14 @@ Loaded the following datasets:
 - stores.csv
 - features.csv
 
-2. Data Preprocessing
+###2. Data Preprocessing
 
 - Merged multiple datasets
 - Handled missing values
 - Converted date columns to datetime format
 - Created new date-based features
 
-3. Exploratory Data Analysis (EDA)
+###3. Exploratory Data Analysis (EDA)
 
 Performed detailed analysis including:
 
@@ -66,7 +66,7 @@ Performed detailed analysis including:
 - Top 10 Performing Stores Analysis
 - Seasonal Sales Pattern Identification
 
-4. Feature Engineering
+###4. Feature Engineering
 
 Created additional features:
 
@@ -74,7 +74,7 @@ Created additional features:
 - Month
 - Week Number
 
-5. Predictive Modeling
+###5. Predictive Modeling
 
 Implemented two machine learning models:
 
@@ -100,7 +100,7 @@ Results:
 
 
 
-Key Findings
+##Key Findings
 
 - Holiday weeks generated higher average sales compared to non-holiday weeks.
 - Significant sales spikes were observed during festive seasons.
@@ -109,7 +109,7 @@ Key Findings
 - Historical sales patterns can effectively predict future business performance.
 
 
-Visualizations
+##Visualizations
 
 The project includes:
 
@@ -122,7 +122,7 @@ All visualizations are available in the Images folder.
 
 
 
-Project Structure
+##Project Structure
 
 Predictive-Analytics-Using-Historical-Data/
 │
@@ -142,7 +142,7 @@ Predictive-Analytics-Using-Historical-Data/
 
 
 
-Results
+##Results
 
 Model| MAE| RMSE| R² Score
 Linear Regression| 15,111| 22,461| 0.03
@@ -150,7 +150,7 @@ Random Forest Regressor| 1,557| 4,297| 0.965
 
 
 
-Future Improvements
+##Future Improvements
 
 - Implement XGBoost and LightGBM models
 - Build an interactive Streamlit dashboard
@@ -159,7 +159,7 @@ Future Improvements
 
 
 
-Author
+##Author
 
 Piyush Royal
 
